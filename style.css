@@ -1,0 +1,58 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #333;
+  --btn-color: #00bfa6;
+  --header-bg: #f0f0f0;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: all 0.3s ease;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: var(--header-bg);
+}
+
+.profile-img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.button-row {
+  margin-top: 20px;
+}
+
+.btn {
+  background-color: var(--btn-color);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+section {
+  padding: 30px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+}
+
+/* Dark Mode */
+body.dark {
+  --bg-color: #1f1f1f;
+  --text-color: #e0e0e0;
+  --header-bg: #2c2c2c;
+}
